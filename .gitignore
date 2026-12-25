@@ -1,0 +1,17 @@
+# Python caches & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+.venv/
+venv/
+
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Local secrets & test files
+.env
+.env.*
+tests/
